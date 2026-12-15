@@ -5,6 +5,7 @@ import os, tarfile
 import enigma
 import shutil
 import re
+from shlex import quote
 from Components.config import config, ConfigSelection, ConfigYesNo
 from Screens.Screen import Screen
 from Components.ConfigList import ConfigListScreen
@@ -879,17 +880,36 @@ class Config(ConfigListScreen, Screen):
 		self.showOutput()
 		self["statusbar"].setText(_('Running...'))
 
-		cmd = 'tar -tzf "%s" && mkdir -p "%s" && tar -xzf "%s" -C "%s" && /etc/init.d/settings-restore.sh %s && killall -9 enigma2' % (backupFile, backupDir, backupFile, backupDir, self.cfgwhere.value)
+		try:
+			unusedInfo, files, mac = readArchiveDetails(backupFile)
+			if not mac or not re.fullmatch(r"[0-9a-f]{12}", mac):
+				raise ValueError("Invalid backup MAC address")
+			if not any(name == "PLi-AutoBackup%s.tar.gz" % mac for name, size in files):
+				raise ValueError("Missing backup file")
+		except (OSError, tarfile.TarError, ValueError) as ex:
+			self.data = str(ex)
+			self.appClosed(1)
+			return
 
-		# Alternative restore without extracting symlinks:
-		# cmd = (
-		#	'tar -tzf "%s" && '
-		#	'mkdir -p "%s" && '
-		#	'tar -xzf "%s" -C "%s" '
-		#	'--exclude="PLi-AutoBackup.tar.gz" '
-		#	'--exclude="autoinstall" '
-		#	'&& /etc/init.d/settings-restore.sh %s && killall -9 enigma2'
-		#	) % (backupFile, backupDir, backupFile, backupDir, self.cfgwhere.value)
+		cmd = (
+			'tar -tzf %s && '
+			'mkdir -p %s && '
+			'tar -xzf %s -C %s '
+			'--exclude="PLi-AutoBackup.tar.gz" '
+			'--exclude="autoinstall" && '
+			'(cd %s && '
+			'(ln -sf PLi-AutoBackup%s.tar.gz PLi-AutoBackup.tar.gz 2>/dev/null || '
+			'cp -f PLi-AutoBackup%s.tar.gz PLi-AutoBackup.tar.gz) && '
+			'%s'
+			'touch .timestamp) && '
+			'/etc/init.d/settings-restore.sh %s && killall -9 enigma2'
+		) % (
+			quote(backupFile), quote(backupDir), quote(backupFile), quote(backupDir),
+			quote(backupDir), mac, mac,
+			'(ln -sf autoinstall%s autoinstall 2>/dev/null || cp -f autoinstall%s autoinstall) && ' % (mac, mac)
+			if any(name == "autoinstall" + mac for name, size in files) else 'rm -f autoinstall%s autoinstall && ' % mac,
+			quote(self.cfgwhere.value)
+		)
 
 		if self.container.execute(cmd):
 			print("[AutoBackup] failed to execute")
@@ -950,11 +970,6 @@ class ArchiveCreator:
 			self.mac,
 			self.mac
 		)
-		backupLinks = (
-			'$(for link in PLi-AutoBackup.tar.gz autoinstall; do '
-			'[ -L "$link" ] && echo "$link"; '
-			'done)'
-		)
 
 		timestamp = strftime("%Y%m%d_%H%M")
 		self.archiveName = "%s.%s.%s.%s%s.tar.gz" % (
@@ -972,7 +987,7 @@ class ArchiveCreator:
 			'archiveFile="$archiveDir/%s" && '
 			'rm -f "$archiveFile" && '
 			'echo "Generating archive to $archiveDir/" && '
-			'tar -czf "$archiveFile" %s %s; '
+			'tar -czf "$archiveFile" %s; '
 			'archiveStatus=$?; '
 			'%s'
 			'rm -rf "%s"; '
@@ -983,7 +998,6 @@ class ArchiveCreator:
 			self.destination,
 			self.archiveName,
 			backupFiles,
-			backupLinks,
 			removeInfoCommand,
 			self.tmpBackupDir
 		)
