@@ -870,7 +870,7 @@ class Config(ConfigListScreen, Screen):
 			return
 		archiveList.removeArchive(selectedIndex)
 
-	def doRestorePreviousConfirmed(self, backupFile, backupDir, answer):
+	def doRestorePreviousConfirmed(self, backupFile, backupDir, answer, confirmedRemoval=None):
 		if not answer:
 			return
 
@@ -886,8 +886,16 @@ class Config(ConfigListScreen, Screen):
 				raise ValueError("Invalid backup MAC address")
 			if not any(name == "PLi-AutoBackup%s.tar.gz" % mac for name, size in files):
 				raise ValueError("Missing backup file")
+			currentMac = getMacAddress()
+			removeLocal = ""
+			if mac != currentMac:
+				localFiles = getLocalRestoreFiles(backupDir, currentMac)
+				if confirmedRemoval != (mac, currentMac, localFiles):
+					raise ValueError("Backup selection changed. Please select the archive again.")
+				if localFiles:
+					removeLocal = " && tar -tzf PLi-AutoBackup.tar.gz >/dev/null && rm -f %s" % " ".join(quote(name) for name in localFiles)
 		except (OSError, tarfile.TarError, ValueError) as ex:
-			self.data = str(ex)
+			self.dataAvail(str(ex))
 			self.appClosed(1)
 			return
 
@@ -901,14 +909,14 @@ class Config(ConfigListScreen, Screen):
 			'(ln -sf PLi-AutoBackup%s.tar.gz PLi-AutoBackup.tar.gz 2>/dev/null || '
 			'cp -f PLi-AutoBackup%s.tar.gz PLi-AutoBackup.tar.gz) && '
 			'%s'
-			'touch .timestamp) && '
+			'touch .timestamp%s) && '
 			'/etc/init.d/settings-restore.sh %s && killall -9 enigma2'
 		) % (
 			quote(backupFile), quote(backupDir), quote(backupFile), quote(backupDir),
 			quote(backupDir), mac, mac,
 			'(ln -sf autoinstall%s autoinstall 2>/dev/null || cp -f autoinstall%s autoinstall) && ' % (mac, mac)
 			if any(name == "autoinstall" + mac for name, size in files) else 'rm -f autoinstall%s autoinstall && ' % mac,
-			quote(self.cfgwhere.value)
+			removeLocal, quote(self.cfgwhere.value)
 		)
 
 		if self.container.execute(cmd):
@@ -1150,6 +1158,11 @@ def readArchiveDetails(backupFile):
 				break
 
 	return archiveInfo, files, backupMac
+
+def getLocalRestoreFiles(backupDir, mac):
+	names = ("autoinstall" + mac, "PLi-AutoBackup%s.tar.gz" % mac)
+	return tuple(name for name in names if os.path.lexists(os.path.join(backupDir, name)))
+
 
 def formatArchiveMacWarning(backupMac):
 	currentMac = getMacAddress()
@@ -1466,25 +1479,32 @@ class ArchiveList(Screen):
 
 		backupFile = current[1]
 
+		currentMac = getMacAddress()
+		confirmedRemoval = None
 		text = _("Restore this backup archive and restart?")
-		if self.backupMac != getMacAddress():
-			text = _("Restore this backup archive anyway and restart?")
-			text = formatArchiveMacWarning(self.backupMac) + text
+		if self.backupMac != currentMac:
+			backupDir = os.path.join(self.configScreen.cfgwhere.value, "backup")
+			localFiles = getLocalRestoreFiles(backupDir, currentMac)
+			confirmedRemoval = (self.backupMac, currentMac, localFiles)
+			text = formatArchiveMacWarning(self.backupMac)
+			if localFiles:
+				text += _("The following local files for this receiver will be deleted before restoring the selected archive:\n%s\n\n") % "\n".join(localFiles)
+			text += _("Restore this backup archive anyway and restart?")
 		text += "\n\n" + os.path.basename(backupFile)
 
 		self.session.openWithCallback(
 			boundFunction(
 				self.restoreConfirmed,
-				backupFile
+				backupFile, confirmedRemoval
 			),
 			MessageBox,
 			text,
 			type=MessageBox.TYPE_YESNO,
-			picon=MessageBox.TYPE_ERROR if self.backupMac != getMacAddress() else MessageBox.TYPE_YESNO,
+			picon=MessageBox.TYPE_ERROR if self.backupMac != currentMac else MessageBox.TYPE_YESNO,
 			default=False
 		)
 
-	def restoreConfirmed(self, backupFile, answer):
+	def restoreConfirmed(self, backupFile, confirmedRemoval, answer):
 		if not answer:
 			return
 
@@ -1492,7 +1512,7 @@ class ArchiveList(Screen):
 		self.configScreen.doRestorePreviousConfirmed(
 			backupFile,
 			os.path.join(self.configScreen.cfgwhere.value, "backup"),
-			True
+			True, confirmedRemoval
 		)
 
 	def delete(self):
