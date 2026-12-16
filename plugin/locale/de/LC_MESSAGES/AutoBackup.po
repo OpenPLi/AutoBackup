@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: enigma2-plugin-extensions-autobackup\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-04 14:56+0100\n"
-"PO-Revision-Date: 2019-07-25 21:34+0200\n"
+"PO-Revision-Date: 2026-12-16 07:28+0100\n"
 "Last-Translator: Pike_Bishop <alfredzngr023@gmail.com>\n"
 "Language-Team: daddelfalk\n"
 "Language: de_DE\n"
@@ -16,88 +16,75 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Poedit-SourceCharset: iso-8859-15\n"
-"X-Generator: Poedit 1.8.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ../plugin.py:47
 msgid "All"
-msgstr ""
+msgstr "Alle"
 
 #: ../ui.py:1585
 msgid "Apply filters"
-msgstr ""
+msgstr "Filter anwenden"
 
 #: ../ui.py:1204
 msgid "Archive contents"
-msgstr ""
+msgstr "Archivinhalt"
 
 #: ../ui.py:855
 msgid "Archive creation failed"
-msgstr ""
+msgstr "Sicherungsarchiv konnte nicht erstellt werden"
 
 #: ../ui.py:1567
 msgid "Archive filters"
-msgstr ""
+msgstr "Archiv Filter"
 
-#
 #: ../ui.py:346
-#, fuzzy
 msgid "Archive location"
-msgstr "Sicherungs-Ort"
+msgstr "Speicherort für Sicherungsarchive"
 
 #: ../plugin.py:50
 msgid "Archive only"
-msgstr ""
+msgstr "Nur Sicherungsarchiv"
 
-#
 #: ../plugin.py:328
 msgid "Auto backup"
 msgstr "Auto-Backup"
 
-#
 #: ../ui.py:287 ../ui.py:340
 msgid "AutoBackup Configuration"
 msgstr "Auto-Backup Konfiguration"
 
-#
 #: ../ui.py:347
-#, fuzzy
 msgid "Automatic backup"
-msgstr "Auto-Backup"
+msgstr "Automatische Sicherung"
 
-#
 #: ../plugin.py:332
 msgid "Automatic settings backup"
 msgstr "Automatische Sicherung der Einstellungen"
 
 #: ../ui.py:347
 msgid "Automatically creates backups at the selected frequency, start time, and backup mode."
-msgstr ""
+msgstr "Erstellt planmäßig Backups entsprechend der eingestellten Parameter (Wiederholung, Startzeit, Modus)"
 
 #: ../ui.py:484
 msgid "Backup EPG cache"
-msgstr "Sichere EPG-Cache"
+msgstr "EPG-Cache sichern"
 
 #: ../ui.py:852
-#, fuzzy
 msgid "Backup archive created"
-msgstr "Sichere EPG-Cache"
+msgstr "Sicherungsarchiv erstellt"
 
 #: ../ui.py:1357 ../ui.py:1412
-#, fuzzy
 msgid "Backup archive list"
-msgstr "Sichere EPG-Cache"
+msgstr "Liste der Sicherungsarchive"
 
-#
 #: ../ui.py:349
-#, fuzzy
 msgid "Backup frequency"
-msgstr "Keine Sicherung vorhanden"
+msgstr "Wiederholung"
 
-#
 #: ../ui.py:351
-#, fuzzy
 msgid "Backup mode"
-msgstr "Sicherungs-Ort"
+msgstr "Modus"
 
 #: ../ui.py:1145
 #, python-format
@@ -106,13 +93,14 @@ msgid ""
 "Current receiver MAC: %s\n"
 "\n"
 msgstr ""
+"Das Backup wurde für einen anderen Receiver erstellt.\n"
+"Aktuelle MAC-Adresse: %s\n"
+"\n"
 
-#
 #: ../ui.py:33 ../ui.py:74
 msgid "CF"
 msgstr "CF"
 
-#
 #: ../ui.py:310 ../ui.py:1584 ../ui.py:1637
 msgid "Cancel"
 msgstr "Abbrechen"
@@ -121,16 +109,14 @@ msgstr "Abbrechen"
 #, python-format
 msgid "Checked %s archive\n"
 msgid_plural "Checked %s archives\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s Archiv geprüft\n"
+msgstr[1] "%s Archive geprüft\n"
 
 #: ../ui.py:607
 msgid "Choose a backup."
-msgstr ""
+msgstr "Wähle ein Backup"
 
-#
 #: ../ui.py:556
-#, fuzzy
 msgid ""
 "Choose a backup.\n"
 "\n"
@@ -138,63 +124,59 @@ msgid ""
 "\n"
 "Do you really want to continue?"
 msgstr ""
-"Damit werden alle Plugins aus der Sicherung neu installiert auf  %s.\n"
-"Möchten Sie wirklich neu installieren ?"
+"Wählen Sie ein Backup.\n"
+"\n"
+"Die Plugins aus der Auto-Install Liste werden installiert. Bereits installierte Pakete werden ignoriert.\n"
+"\n"
+"Möchten Sie den Vorgang fortsetzen?"
 
-#
 #: ../ui.py:352
 msgid "Create Autoinstall"
-msgstr "Erstelle Auto-Installation"
+msgstr "Auto-Install erstellen"
 
 #: ../ui.py:483
 msgid "Create a local backup and archive of the current settings (same as pressing the yellow button on the main screen)."
-msgstr ""
+msgstr "Erstellt ein Sicherungsarchiv und ein lokales Backup mit den aktuellen Einstellungen. (Entspricht der Taste GELB im Hauptfenster)"
 
 #: ../ui.py:488
 msgid "Create a separate archive with current settings and autoinstall list without overwriting the existing backup. The hostname and slot number are added to the archive name."
-msgstr ""
+msgstr "Erstellt ein Sicherungsarchiv mit den aktuellen Einstellungen inkl. Auto-Install, ohne das lokale Backup zu überschreiben. Hostname und Slot-Nummer werden dem Archivnamen hinzugefügt."
 
 #: ../ui.py:488
 msgid "Create archive with current settings"
-msgstr ""
+msgstr "Ein Sicherungsarchiv erstellen"
 
 #: ../plugin.py:19
 msgid "Daily"
-msgstr ""
+msgstr "Täglich"
 
 #: ../ui.py:632 ../ui.py:654 ../ui.py:1367
 msgid "Delete"
-msgstr ""
+msgstr "Löschen"
 
 #: ../ui.py:637 ../ui.py:664
-#, fuzzy
 msgid "Delete 'autoinstall' list?"
-msgstr "Lösche Auto-Installations Liste"
+msgstr "Auto-Install Liste löschen?"
 
 #: ../ui.py:658
-#, fuzzy
 msgid "Delete including the generic 'autoinstall' file"
-msgstr "Lösche Auto-Installations Liste"
+msgstr "Lösche auch die generische 'autoinstal' Datei"
 
-#
 #: ../ui.py:1676
 msgid "Deselect"
-msgstr "Markierung aufheben"
+msgstr "Auswahl aufheben"
 
 #: ../ui.py:346
-#, fuzzy
 msgid "Directory where backup archives are stored."
-msgstr "Sichere EPG-Cache"
+msgstr "Verzeichnis, in dem Sicherungsarchive gespeichert werden"
 
-#
 #: ../ui.py:345
-#, fuzzy
 msgid "Directory where local backup is created."
-msgstr "Automatische tägliche Sicherung"
+msgstr "Verzeichnis, in dem das lokale Backup erstellt wird"
 
 #: ../ui.py:464
 msgid "Discard unsaved changes?"
-msgstr ""
+msgstr "Änderungen verwerfen?"
 
 #: ../ui.py:677
 msgid ""
@@ -202,172 +184,157 @@ msgid ""
 "\n"
 "On shared storage, it may belong to another receiver!"
 msgstr ""
+"Soll die generische 'autoinstall'-Datei wirklich gelöscht werden?\n"
+"\n"
+"An einem gemeinsamen Speicherort könnte sie zu einem anderen Receiver gehören!"
 
-#
 #: ../ui.py:1498
-#, fuzzy
 msgid "Do you really want to delete this backup archive?"
-msgstr ""
-"Damit wird Ihre Sicherung aus %s wiederhergestellt.\n"
-"Möchten Sie die Einstellungen wirklich wiederherstellen und neu starten ?"
+msgstr "Soll das Sicherungsarchiv wirklich gelöscht werden?"
 
-#
 #: ../ui.py:723 ../ui.py:851
 msgid "Done"
 msgstr "Fertig"
 
 #: ../ui.py:1580
 msgid "Enigma"
-msgstr ""
+msgstr "Enigma"
 
 #: ../plugin.py:18
 msgid "Every 12 hours"
-msgstr ""
+msgstr "Alle 12 Stunden"
 
 #: ../plugin.py:15
 msgid "Every 2 hours"
-msgstr ""
+msgstr "Alle 2 Stunden"
 
 #: ../plugin.py:16
 msgid "Every 4 hours"
-msgstr ""
+msgstr "Alle 4 Stunden"
 
 #: ../plugin.py:17
 msgid "Every 6 hours"
-msgstr ""
+msgstr "Alle 6 Stunden"
 
 #: ../plugin.py:24
 msgid "Every Friday"
-msgstr ""
+msgstr "Jeden Freitag"
 
 #: ../plugin.py:20
 msgid "Every Monday"
-msgstr ""
+msgstr "Jeden Montag"
 
 #: ../plugin.py:25
 msgid "Every Saturday"
-msgstr ""
+msgstr "Jeden Samstag"
 
 #: ../plugin.py:26
 msgid "Every Sunday"
-msgstr ""
+msgstr "Jeden Sonntag"
 
 #: ../plugin.py:23
 msgid "Every Thursday"
-msgstr ""
+msgstr "Jeden Donnerstag"
 
 #: ../plugin.py:21
 msgid "Every Tuesday"
-msgstr ""
+msgstr "Jeden Dienstag"
 
 #: ../plugin.py:22
 msgid "Every Wednesday"
-msgstr ""
+msgstr "Jeden Mittwoch"
 
 #: ../plugin.py:14
 msgid "Every hour"
-msgstr ""
+msgstr "Alle 60 Minuten"
 
-#
 #: ../ui.py:723 ../ui.py:854
 msgid "Failed"
 msgstr "Fehlgeschlagen"
 
-#
 #: ../ui.py:866
-#, fuzzy
 msgid "Failed to delete backup."
-msgstr "Dateien zum Sichern auswählen"
+msgstr "Das Backup konnte nicht gelöscht werden."
 
 #: ../ui.py:1370
 msgid "Filters"
-msgstr ""
+msgstr "Filter"
 
-#
 #: ../ui.py:31 ../ui.py:76
 msgid "Harddisk"
 msgstr "Festplatte"
 
 #: ../ui.py:1578
 msgid "Hostname"
-msgstr ""
+msgstr "Hostname"
 
 #: ../ui.py:1579
 msgid "Image"
-msgstr ""
+msgstr "Image"
 
 #: ../ui.py:485
 msgid "Install all plugins listed in the 'autoinstall' file. Already installed plugins are skipped."
-msgstr ""
+msgstr "Installiert alle Plugins aus der Auto-Install Liste. Bereits installierte Pakete werden übersprungen."
 
 #: ../ui.py:352
 msgid "Keep an Autoinstall file with a list of installed packages in the local backup."
-msgstr ""
+msgstr "Erstellt zu jedem Backup eine Auto-Install Liste der installierten Pakete/Plugins"
 
 #: ../ui.py:354
-#, fuzzy
 msgid "Keep backup archives"
-msgstr "Sichere EPG-Cache"
+msgstr "Ältere Archive behalten"
 
 #: ../ui.py:417
-#, fuzzy
 msgid "Last backup archive"
-msgstr "Sichere EPG-Cache"
+msgstr "Letztes Sicherungsarchiv"
 
-#
 #: ../ui.py:406
-#, fuzzy
 msgid "Last local backup"
-msgstr "Letztes Sicherungsdatum"
+msgstr "Letztes lokale Backup"
 
-#
 #: ../ui.py:345
-#, fuzzy
 msgid "Local backup"
-msgstr "Letztes Sicherungsdatum"
+msgstr "Speicherort für lokales Backup"
 
 #: ../plugin.py:51
-#, fuzzy
 msgid "Local backup and archive"
-msgstr "Sichere EPG-Cache"
+msgstr "Lokales Backup und Sicherungsarchiv"
 
 #: ../ui.py:314
 msgid "MENU"
 msgstr ""
 
-#
 #: ../ui.py:312
 msgid "Manual"
 msgstr "Manuell"
 
 #: ../ui.py:1580
 msgid "Match the current enigma name using the archive name or the info file."
-msgstr ""
+msgstr "Die aktuelle Enigma-Bezeichnung muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
 #: ../ui.py:1578
 msgid "Match the current hostname using the archive name or the info file."
-msgstr ""
+msgstr "Der aktuelle Hostname muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
 #: ../ui.py:1579
 msgid "Match the current image name using the archive name or the info file."
-msgstr ""
+msgstr "Die aktuelle Image-Bezeichnung muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
 #: ../ui.py:1577
 msgid "Match the current receiver MAC address using the archive name, info file or filenames in the archive."
-msgstr ""
+msgstr "Die aktuelle MAC-Adresse des Receivers muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
 #: ../ui.py:1581
 msgid "Match the current slot number using the archive name or the info file."
-msgstr ""
+msgstr "Die aktuelle Slot-Nummer muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
 #: ../ui.py:631 ../ui.py:653
 msgid "No"
-msgstr ""
+msgstr "Nein"
 
 #: ../ui.py:553 ../ui.py:600
-#, fuzzy
 msgid "No 'autoinstall' file found"
-msgstr "Lösche Auto-Installations Liste"
+msgstr "Keine 'autoinstall' Datei gefunden"
 
 #: ../ui.py:566
 msgid ""
@@ -377,6 +344,11 @@ msgid ""
 "\n"
 "Use it anyway?"
 msgstr ""
+"Es wurde keine Auto-Install Liste, passend zur MAC-Adresse dieses Receivers gefunden.\n"
+"\n"
+"Die generische 'autoinstall' Datei könnte von einem anderen Receiver sein.\n"
+"\n"
+"Trotzdem verwenden?"
 
 #: ../ui.py:645
 msgid ""
@@ -386,6 +358,11 @@ msgid ""
 "\n"
 "Delete it anyway?"
 msgstr ""
+"Es wurde keine Auto-Install Liste, passend zur MAC-Adresse dieses Receivers gefunden.\n"
+"\n"
+"Die generische 'autoinstall' Datei könnte von einem anderen Receiver sein.\n"
+"\n"
+"Trotzdem löschen?"
 
 #: ../ui.py:1419 ../ui.py:1513
 msgid ""
@@ -393,75 +370,69 @@ msgid ""
 "\n"
 "Try changing the filter settings."
 msgstr ""
+"Kein passendes Sicherungsarchiv gefunden.\n"
+"\n"
+"Versuche es mit anderen Filter-Einstellungen."
 
 #: ../ui.py:1412
 msgid "No exact match found - other archives"
-msgstr ""
+msgstr "Keine exakte Übereinstimmung - andere Archive"
 
-#
 #: ../ui.py:408
-#, fuzzy
 msgid "No local backup present"
-msgstr "Keine Sicherung vorhanden"
+msgstr "Kein lokales Backup vorhanden"
 
-#
 #: ../ui.py:419
-#, fuzzy
 msgid "No matching backup archive present"
-msgstr "Keine Sicherung vorhanden"
+msgstr "Kein passendes Sicherungsarchiv vorhanden"
 
-#
 #: ../ui.py:393
 msgid "No suitable media found, insert USB stick, flash card or harddisk."
 msgstr "Kein passendes Sicherungsmedium gefunden. Bitte einen USB-Stick, CF oder Festplatte anstecken."
 
-#
 #: ../ui.py:300
 msgid "Nowhere"
 msgstr "Nirgendwo"
 
 #: ../ui.py:1431
 msgid "Original order"
-msgstr ""
+msgstr "Reihenfolge"
 
 #: ../ui.py:1690
 msgid "Really close without saving settings?"
-msgstr ""
+msgstr "Beenden ohne die Einstellungen zu speichern?"
 
 #: ../ui.py:1577
 msgid "Receiver MAC"
-msgstr ""
+msgstr "MAC-Adresse"
 
 #: ../ui.py:486
 msgid "Remove autoinstall list"
-msgstr "Lösche Auto-Installations Liste"
+msgstr "Auto-Install Liste löschen"
 
 #: ../ui.py:486
-#, fuzzy
 msgid "Remove the 'autoinstall' file from a local backup."
-msgstr "Lösche Auto-Installations Liste"
+msgstr "Entfernt die 'autoinstall' Datei aus dem lokalem Backup"
 
-#
 #: ../ui.py:313 ../ui.py:487 ../ui.py:1368
 msgid "Restore"
 msgstr "Wiederherstellen"
 
 #: ../ui.py:489
-#, fuzzy
 msgid "Restore from archive"
-msgstr "Sichere vorhergehendes Backup"
+msgstr "Wiederherstellen aus einem Sicherungsarchiv"
 
 #: ../ui.py:489
 msgid "Restore settings from a selected archive. MAC address is verified, archive is extracted and settings are restored."
-msgstr ""
+msgstr "Wähle ein Sicherungsarchiv. Die MAC-Adresse wird geprüft, das Archiv entpackt und die Einstellungen wiederhergestellt."
 
 #: ../ui.py:487
 msgid "Restore settings from the latest valid backup archive (same as pressing the blue button on the main screen)."
-msgstr ""
+msgstr "Die Einstellungen aus dem letzten Backup wiederherstellen. (Entspricht der Taste BLAU im Hauptfenster)"
 
 #: ../ui.py:1456
 msgid "Restore this backup archive and restart?"
-msgstr ""
+msgstr "Dieses Sicherungsarchiv wiederherstellen und neu starten?"
 
 #: ../ui.py:774
 #, python-format
@@ -472,110 +443,100 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
+"Dieses Sicherungsarchiv wiederherstellen und neu starten?\n"
+"\n"
+"\n"
+"\n"
+"%s"
 
 #: ../ui.py:1458
 msgid "Restore this backup archive anyway and restart?"
-msgstr ""
+msgstr "Dieses Sicherungsarchiv trotzdem wiederherstellen und neu starten?"
 
 #: ../ui.py:1369 ../ui.py:1431
 msgid "Reverse order"
-msgstr ""
+msgstr "Reihenfolge"
 
-#
 #: ../ui.py:483
 msgid "Run a backup now"
 msgstr "Jetzt eine Sicherung starten"
 
-#
 #: ../ui.py:485
 msgid "Run autoinstall"
-msgstr "Erstelle Auto-Installation"
+msgstr "Auto-Install ausführen"
 
-#
 #: ../ui.py:521 ../ui.py:576 ../ui.py:808 ../ui.py:881
 msgid "Running..."
 msgstr "Wird ausgeführt ..."
 
-#
 #: ../ui.py:34
 msgid "SD"
 msgstr "SD"
 
 #: ../ui.py:357
 msgid "Same as local"
-msgstr ""
+msgstr "wie lokales Backup"
 
-#
 #: ../ui.py:311 ../ui.py:1638
 msgid "Save"
 msgstr "Speichern"
 
 #: ../ui.py:353
-#, fuzzy
 msgid "Save EPG cache"
-msgstr "Sichere EPG-Cache"
+msgstr "EPG-Cache sichern"
 
 #: ../ui.py:484
 msgid "Save current contents of EPG cache to a file."
-msgstr ""
+msgstr "Speichert den aktuellen EPG-Cache in einer Datei."
 
 #: ../ui.py:353
 msgid "Saves the contents of the EPG cache to a file before creating a manual backup."
-msgstr ""
+msgstr "Speichert den aktuellen EPG-Cache, bevor ein manuelles Backup erstellt wird, in einer Datei"
 
 #: ../ui.py:750
 #, python-format
 msgid "Search time: %s"
-msgstr ""
+msgstr "Zeit für Suche: %s"
 
-#
 #: ../ui.py:1678
 msgid "Select"
 msgstr "Auswählen"
 
 #: ../ui.py:482
 msgid "Select files and folders to include in the backup. Basic backup items are already selected."
-msgstr ""
+msgstr "Wählen Sie weitere Ordner und Dateien, die zusätzlich zur Standard-Auswahl gesichert werden sollen."
 
-#
 #: ../ui.py:482
 msgid "Select files to backup"
 msgstr "Dateien zum Sichern auswählen"
 
-#
 #: ../ui.py:1669
 msgid "Select files/folders to backup"
-msgstr "Wählen Sie die Dateien / Ordner für die Sicherung"
+msgstr "Dateien und Ordner, die gesichert werden sollen"
 
 #: ../ui.py:354
 msgid "Select how many backup archives of each type are kept."
-msgstr ""
+msgstr "Anzahl der Sicherungsarchive die je Typ erhalten bleiben sollen"
 
-#
 #: ../ui.py:349
-#, fuzzy
 msgid "Select how often an automatic backup is created."
-msgstr "Automatische tägliche Sicherung"
+msgstr "Wiederholungsintervall der automatischen Sicherung"
 
-#
 #: ../ui.py:350
-#, fuzzy
 msgid "Set the reference time for automatic backups."
-msgstr "Automatische tägliche Sicherung"
+msgstr "Startzeit (Referenz-Zeit) für automatische Backups"
 
 #: ../ui.py:1581
 msgid "Slot"
-msgstr ""
+msgstr "Slot"
 
 #: ../ui.py:351
 msgid "Specifies whether 'Automatic backup' creates backup archives only or also overwrites the local backup each time."
-msgstr ""
+msgstr "Auswahl, ob nur ein Sicherungsarchiv erstellt wird oder auch ein lokales Backup, das jedesmal überschrieben wird"
 
-#
 #: ../ui.py:350
-#, fuzzy
 msgid "Start time"
-msgstr "Automatische Startzeit"
+msgstr "Startzeit"
 
 #: ../ui.py:445
 msgid ""
@@ -583,39 +544,38 @@ msgid ""
 "\n"
 "Do you want to continue?"
 msgstr ""
+"Der gewählte Speicherort könnte den internen Speicher füllen und zu einer Fehlfunktion des Receivers führen.\n"
+"\n"
+"Trotzdem fortfahren?"
 
-#
 #: ../ui.py:32
 msgid "USB"
 msgstr "USB"
 
 #: ../ui.py:422
-#, fuzzy
 msgid "Unable to read backup archive status"
-msgstr "Sichere EPG-Cache"
+msgstr "Der Status des Sicherungarchivs konnte nicht ausgelesen werden."
 
 #: ../ui.py:1549
 msgid "Unable to read backup archive."
-msgstr ""
+msgstr "Das Archiv kann nicht gelesen werden."
 
-#
 #: ../ui.py:411
-#, fuzzy
 msgid "Unable to read local backup status"
-msgstr "Letztes Sicherungsdatum"
+msgstr "Der Status des lokalen Backups konnte nicht ausgelesen werden."
 
 #: ../ui.py:208 ../ui.py:222
 msgid "Unknown time"
-msgstr ""
+msgstr "Unbekannte Zeit"
 
 #: ../ui.py:1187
 msgid "autobackup.info file is missing in archive"
-msgstr ""
+msgstr "Die autobackup.info Datei fehlt im Archiv"
 
 #: ../ui.py:548 ../ui.py:592 ../ui.py:770
 msgid "from: "
-msgstr ""
+msgstr "von: "
 
 #: ../ui.py:71
 msgid "root"
-msgstr "Hauptverzeichnis"
+msgstr "root-Verzeichnis"
