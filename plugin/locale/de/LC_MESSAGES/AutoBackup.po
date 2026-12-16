@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: enigma2-plugin-extensions-autobackup\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-04 14:56+0100\n"
+"POT-Creation-Date: 2026-12-16 10:32+0100\n"
 "PO-Revision-Date: 2026-12-16 07:28+0100\n"
 "Last-Translator: Pike_Bishop <alfredzngr023@gmail.com>\n"
 "Language-Team: daddelfalk\n"
@@ -22,11 +22,11 @@ msgstr ""
 msgid "All"
 msgstr "Alle"
 
-#: ../ui.py:1585
+#: ../ui.py:1619
 msgid "Apply filters"
 msgstr "Filter anwenden"
 
-#: ../ui.py:1204
+#: ../ui.py:1230
 msgid "Archive contents"
 msgstr "Archivinhalt"
 
@@ -34,7 +34,7 @@ msgstr "Archivinhalt"
 msgid "Archive creation failed"
 msgstr "Sicherungsarchiv konnte nicht erstellt werden"
 
-#: ../ui.py:1567
+#: ../ui.py:1601
 msgid "Archive filters"
 msgstr "Archiv Filter"
 
@@ -50,7 +50,7 @@ msgstr "Nur Sicherungsarchiv"
 msgid "Auto backup"
 msgstr "Auto-Backup"
 
-#: ../ui.py:287 ../ui.py:340
+#: ../ui.py:288 ../ui.py:340
 msgid "AutoBackup Configuration"
 msgstr "Auto-Backup Konfiguration"
 
@@ -74,7 +74,7 @@ msgstr "EPG-Cache sichern"
 msgid "Backup archive created"
 msgstr "Sicherungsarchiv erstellt"
 
-#: ../ui.py:1357 ../ui.py:1412
+#: ../ui.py:1383 ../ui.py:1438
 msgid "Backup archive list"
 msgstr "Liste der Sicherungsarchive"
 
@@ -86,7 +86,7 @@ msgstr "Wiederholung"
 msgid "Backup mode"
 msgstr "Modus"
 
-#: ../ui.py:1145
+#: ../ui.py:1171
 #, python-format
 msgid ""
 "Backup was created for another receiver.\n"
@@ -97,11 +97,11 @@ msgstr ""
 "Aktuelle MAC-Adresse: %s\n"
 "\n"
 
-#: ../ui.py:33 ../ui.py:74
+#: ../ui.py:34 ../ui.py:75
 msgid "CF"
 msgstr "CF"
 
-#: ../ui.py:310 ../ui.py:1584 ../ui.py:1637
+#: ../ui.py:310 ../ui.py:1618 ../ui.py:1671
 msgid "Cancel"
 msgstr "Abbrechen"
 
@@ -150,7 +150,7 @@ msgstr "Ein Sicherungsarchiv erstellen"
 msgid "Daily"
 msgstr "Täglich"
 
-#: ../ui.py:632 ../ui.py:654 ../ui.py:1367
+#: ../ui.py:632 ../ui.py:654 ../ui.py:1393
 msgid "Delete"
 msgstr "Löschen"
 
@@ -162,7 +162,7 @@ msgstr "Auto-Install Liste löschen?"
 msgid "Delete including the generic 'autoinstall' file"
 msgstr "Lösche auch die generische 'autoinstal' Datei"
 
-#: ../ui.py:1676
+#: ../ui.py:1710
 msgid "Deselect"
 msgstr "Auswahl aufheben"
 
@@ -188,7 +188,7 @@ msgstr ""
 "\n"
 "An einem gemeinsamen Speicherort könnte sie zu einem anderen Receiver gehören!"
 
-#: ../ui.py:1498
+#: ../ui.py:1531
 msgid "Do you really want to delete this backup archive?"
 msgstr "Soll das Sicherungsarchiv wirklich gelöscht werden?"
 
@@ -196,7 +196,7 @@ msgstr "Soll das Sicherungsarchiv wirklich gelöscht werden?"
 msgid "Done"
 msgstr "Fertig"
 
-#: ../ui.py:1580
+#: ../ui.py:1614
 msgid "Enigma"
 msgstr "Enigma"
 
@@ -256,19 +256,19 @@ msgstr "Fehlgeschlagen"
 msgid "Failed to delete backup."
 msgstr "Das Backup konnte nicht gelöscht werden."
 
-#: ../ui.py:1370
+#: ../ui.py:1396
 msgid "Filters"
 msgstr "Filter"
 
-#: ../ui.py:31 ../ui.py:76
+#: ../ui.py:32 ../ui.py:77
 msgid "Harddisk"
 msgstr "Festplatte"
 
-#: ../ui.py:1578
+#: ../ui.py:1612
 msgid "Hostname"
 msgstr "Hostname"
 
-#: ../ui.py:1579
+#: ../ui.py:1613
 msgid "Image"
 msgstr "Image"
 
@@ -308,23 +308,23 @@ msgstr ""
 msgid "Manual"
 msgstr "Manuell"
 
-#: ../ui.py:1580
+#: ../ui.py:1614
 msgid "Match the current enigma name using the archive name or the info file."
 msgstr "Die aktuelle Enigma-Bezeichnung muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
-#: ../ui.py:1578
+#: ../ui.py:1612
 msgid "Match the current hostname using the archive name or the info file."
 msgstr "Der aktuelle Hostname muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
-#: ../ui.py:1579
+#: ../ui.py:1613
 msgid "Match the current image name using the archive name or the info file."
 msgstr "Die aktuelle Image-Bezeichnung muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
-#: ../ui.py:1577
+#: ../ui.py:1611
 msgid "Match the current receiver MAC address using the archive name, info file or filenames in the archive."
 msgstr "Die aktuelle MAC-Adresse des Receivers muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
-#: ../ui.py:1581
+#: ../ui.py:1615
 msgid "Match the current slot number using the archive name or the info file."
 msgstr "Die aktuelle Slot-Nummer muss mit dem Eintrag in der Info-Datei des Archivs übereinstimmen."
 
@@ -364,7 +364,7 @@ msgstr ""
 "\n"
 "Trotzdem löschen?"
 
-#: ../ui.py:1419 ../ui.py:1513
+#: ../ui.py:1445 ../ui.py:1546
 msgid ""
 "No backup archives match the current filters.\n"
 "\n"
@@ -374,7 +374,7 @@ msgstr ""
 "\n"
 "Versuche es mit anderen Filter-Einstellungen."
 
-#: ../ui.py:1412
+#: ../ui.py:1438
 msgid "No exact match found - other archives"
 msgstr "Keine exakte Übereinstimmung - andere Archive"
 
@@ -394,15 +394,15 @@ msgstr "Kein passendes Sicherungsmedium gefunden. Bitte einen USB-Stick, CF oder
 msgid "Nowhere"
 msgstr "Nirgendwo"
 
-#: ../ui.py:1431
+#: ../ui.py:1457
 msgid "Original order"
 msgstr "Reihenfolge"
 
-#: ../ui.py:1690
+#: ../ui.py:1724
 msgid "Really close without saving settings?"
 msgstr "Beenden ohne die Einstellungen zu speichern?"
 
-#: ../ui.py:1577
+#: ../ui.py:1611
 msgid "Receiver MAC"
 msgstr "MAC-Adresse"
 
@@ -414,7 +414,7 @@ msgstr "Auto-Install Liste löschen"
 msgid "Remove the 'autoinstall' file from a local backup."
 msgstr "Entfernt die 'autoinstall' Datei aus dem lokalem Backup"
 
-#: ../ui.py:313 ../ui.py:487 ../ui.py:1368
+#: ../ui.py:313 ../ui.py:487 ../ui.py:1394
 msgid "Restore"
 msgstr "Wiederherstellen"
 
@@ -430,7 +430,7 @@ msgstr "Wähle ein Sicherungsarchiv. Die MAC-Adresse wird geprüft, das Archiv e
 msgid "Restore settings from the latest valid backup archive (same as pressing the blue button on the main screen)."
 msgstr "Die Einstellungen aus dem letzten Backup wiederherstellen. (Entspricht der Taste BLAU im Hauptfenster)"
 
-#: ../ui.py:1456
+#: ../ui.py:1484
 msgid "Restore this backup archive and restart?"
 msgstr "Dieses Sicherungsarchiv wiederherstellen und neu starten?"
 
@@ -449,11 +449,11 @@ msgstr ""
 "\n"
 "%s"
 
-#: ../ui.py:1458
+#: ../ui.py:1492
 msgid "Restore this backup archive anyway and restart?"
 msgstr "Dieses Sicherungsarchiv trotzdem wiederherstellen und neu starten?"
 
-#: ../ui.py:1369 ../ui.py:1431
+#: ../ui.py:1395 ../ui.py:1457
 msgid "Reverse order"
 msgstr "Reihenfolge"
 
@@ -469,7 +469,7 @@ msgstr "Auto-Install ausführen"
 msgid "Running..."
 msgstr "Wird ausgeführt ..."
 
-#: ../ui.py:34
+#: ../ui.py:35
 msgid "SD"
 msgstr "SD"
 
@@ -477,7 +477,7 @@ msgstr "SD"
 msgid "Same as local"
 msgstr "wie lokales Backup"
 
-#: ../ui.py:311 ../ui.py:1638
+#: ../ui.py:311 ../ui.py:1672
 msgid "Save"
 msgstr "Speichern"
 
@@ -498,7 +498,7 @@ msgstr "Speichert den aktuellen EPG-Cache, bevor ein manuelles Backup erstellt w
 msgid "Search time: %s"
 msgstr "Zeit für Suche: %s"
 
-#: ../ui.py:1678
+#: ../ui.py:1712
 msgid "Select"
 msgstr "Auswählen"
 
@@ -510,7 +510,7 @@ msgstr "Wählen Sie weitere Ordner und Dateien, die zusätzlich zur Standard-Aus
 msgid "Select files to backup"
 msgstr "Dateien zum Sichern auswählen"
 
-#: ../ui.py:1669
+#: ../ui.py:1703
 msgid "Select files/folders to backup"
 msgstr "Dateien und Ordner, die gesichert werden sollen"
 
@@ -526,7 +526,7 @@ msgstr "Wiederholungsintervall der automatischen Sicherung"
 msgid "Set the reference time for automatic backups."
 msgstr "Startzeit (Referenz-Zeit) für automatische Backups"
 
-#: ../ui.py:1581
+#: ../ui.py:1615
 msgid "Slot"
 msgstr "Slot"
 
@@ -548,7 +548,15 @@ msgstr ""
 "\n"
 "Trotzdem fortfahren?"
 
-#: ../ui.py:32
+#: ../ui.py:1491
+#, python-format
+msgid ""
+"The following local files for this receiver will be deleted before restoring the selected archive:\n"
+"%s\n"
+"\n"
+msgstr ""
+
+#: ../ui.py:33
 msgid "USB"
 msgstr "USB"
 
@@ -556,7 +564,7 @@ msgstr "USB"
 msgid "Unable to read backup archive status"
 msgstr "Der Status des Sicherungarchivs konnte nicht ausgelesen werden."
 
-#: ../ui.py:1549
+#: ../ui.py:1582
 msgid "Unable to read backup archive."
 msgstr "Das Archiv kann nicht gelesen werden."
 
@@ -564,11 +572,11 @@ msgstr "Das Archiv kann nicht gelesen werden."
 msgid "Unable to read local backup status"
 msgstr "Der Status des lokalen Backups konnte nicht ausgelesen werden."
 
-#: ../ui.py:208 ../ui.py:222
+#: ../ui.py:209 ../ui.py:223
 msgid "Unknown time"
 msgstr "Unbekannte Zeit"
 
-#: ../ui.py:1187
+#: ../ui.py:1213
 msgid "autobackup.info file is missing in archive"
 msgstr "Die autobackup.info Datei fehlt im Archiv"
 
@@ -576,6 +584,6 @@ msgstr "Die autobackup.info Datei fehlt im Archiv"
 msgid "from: "
 msgstr "von: "
 
-#: ../ui.py:71
+#: ../ui.py:72
 msgid "root"
 msgstr "root-Verzeichnis"

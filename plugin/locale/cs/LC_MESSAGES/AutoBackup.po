@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ims\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-04 14:56+0100\n"
+"POT-Creation-Date: 2026-12-16 10:32+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: ims <ims@openpli.org>\n"
 "Language-Team: PLi <ims21@users.sourceforge.net>\n"
@@ -18,11 +18,11 @@ msgstr ""
 msgid "All"
 msgstr "Všechny"
 
-#: ../ui.py:1585
+#: ../ui.py:1619
 msgid "Apply filters"
 msgstr "Použít filtry"
 
-#: ../ui.py:1204
+#: ../ui.py:1230
 msgid "Archive contents"
 msgstr "Obsah archivu"
 
@@ -30,7 +30,7 @@ msgstr "Obsah archivu"
 msgid "Archive creation failed"
 msgstr "Založení archivu zálohy se nezdařilo"
 
-#: ../ui.py:1567
+#: ../ui.py:1601
 msgid "Archive filters"
 msgstr "Filtry archivů"
 
@@ -48,7 +48,7 @@ msgid "Auto backup"
 msgstr "Auto backup"
 
 #
-#: ../ui.py:287 ../ui.py:340
+#: ../ui.py:288 ../ui.py:340
 msgid "AutoBackup Configuration"
 msgstr "Nastavení AutoBackup"
 
@@ -74,7 +74,7 @@ msgstr "Uložit EPG cache"
 msgid "Backup archive created"
 msgstr "Archiv zálohy vytvořen"
 
-#: ../ui.py:1357 ../ui.py:1412
+#: ../ui.py:1383 ../ui.py:1438
 msgid "Backup archive list"
 msgstr "Seznam archivů záloh"
 
@@ -90,7 +90,7 @@ msgstr "Interval zálohování"
 msgid "Backup mode"
 msgstr "Typ zálohy"
 
-#: ../ui.py:1145
+#: ../ui.py:1171
 #, python-format
 msgid ""
 "Backup was created for another receiver.\n"
@@ -101,12 +101,12 @@ msgstr ""
 "MAC adresa přijímače: %s\n"
 "\n"
 
-#: ../ui.py:33 ../ui.py:74
+#: ../ui.py:34 ../ui.py:75
 msgid "CF"
 msgstr "CF"
 
 #
-#: ../ui.py:310 ../ui.py:1584 ../ui.py:1637
+#: ../ui.py:310 ../ui.py:1618 ../ui.py:1671
 msgid "Cancel"
 msgstr "Zavřít"
 
@@ -157,7 +157,7 @@ msgstr "Vytvořit archiv aktuálního nastavení"
 msgid "Daily"
 msgstr "denně"
 
-#: ../ui.py:632 ../ui.py:654 ../ui.py:1367
+#: ../ui.py:632 ../ui.py:654 ../ui.py:1393
 msgid "Delete"
 msgstr "Smazat"
 
@@ -170,7 +170,7 @@ msgid "Delete including the generic 'autoinstall' file"
 msgstr "Smazat včetně obecného 'autoinstall' souboru"
 
 #
-#: ../ui.py:1676
+#: ../ui.py:1710
 msgid "Deselect"
 msgstr "Odebrat"
 
@@ -196,7 +196,7 @@ msgstr ""
 "\n"
 "Na sdíleném úložišti může patřit jinému přijímači!"
 
-#: ../ui.py:1498
+#: ../ui.py:1531
 msgid "Do you really want to delete this backup archive?"
 msgstr "Opravdu chcete smazat tento archiv se zálohou?"
 
@@ -205,7 +205,7 @@ msgstr "Opravdu chcete smazat tento archiv se zálohou?"
 msgid "Done"
 msgstr "Dokončeno"
 
-#: ../ui.py:1580
+#: ../ui.py:1614
 msgid "Enigma"
 msgstr "Enigma"
 
@@ -266,20 +266,20 @@ msgstr "Selhalo"
 msgid "Failed to delete backup."
 msgstr "Smazání archivu selhalo."
 
-#: ../ui.py:1370
+#: ../ui.py:1396
 msgid "Filters"
 msgstr "Filtry"
 
 #
-#: ../ui.py:31 ../ui.py:76
+#: ../ui.py:32 ../ui.py:77
 msgid "Harddisk"
 msgstr "Pevný disk"
 
-#: ../ui.py:1578
+#: ../ui.py:1612
 msgid "Hostname"
 msgstr "Hostname"
 
-#: ../ui.py:1579
+#: ../ui.py:1613
 msgid "Image"
 msgstr "Image"
 
@@ -322,23 +322,23 @@ msgstr ""
 msgid "Manual"
 msgstr "Ručně"
 
-#: ../ui.py:1580
+#: ../ui.py:1614
 msgid "Match the current enigma name using the archive name or the info file."
 msgstr "Porovnává aktuální název enigma s názvem uloženým v autobackup.info."
 
-#: ../ui.py:1578
+#: ../ui.py:1612
 msgid "Match the current hostname using the archive name or the info file."
 msgstr "Porovnává aktuální hostname s názvem archivu nebo se souborem autobackup.info."
 
-#: ../ui.py:1579
+#: ../ui.py:1613
 msgid "Match the current image name using the archive name or the info file."
 msgstr "Porovnává aktuální image s názvem archivu nebo se souborem autobackup.info."
 
-#: ../ui.py:1577
+#: ../ui.py:1611
 msgid "Match the current receiver MAC address using the archive name, info file or filenames in the archive."
 msgstr "Porovnává aktuální MAC adresu přijímače s názvem archivu, souborem autobackup.info nebo s názvy souborů v archivu."
 
-#: ../ui.py:1581
+#: ../ui.py:1615
 msgid "Match the current slot number using the archive name or the info file."
 msgstr "Porovnává aktuální číslo slotu s názvem archivu nebo se souborem autobackup.info."
 
@@ -378,7 +378,7 @@ msgstr ""
 "\n"
 "Chcete ho přesto smazat?"
 
-#: ../ui.py:1419 ../ui.py:1513
+#: ../ui.py:1445 ../ui.py:1546
 msgid ""
 "No backup archives match the current filters.\n"
 "\n"
@@ -388,7 +388,7 @@ msgstr ""
 "\n"
 "Zkuste změnit nastavení filtrů."
 
-#: ../ui.py:1412
+#: ../ui.py:1438
 msgid "No exact match found - other archives"
 msgstr "Přesná shoda nenalezena – ostatní archivy"
 
@@ -409,15 +409,15 @@ msgstr "Žádné vhodné médium nebylo nalezeno. Vložte USB, flash kartu nebo 
 msgid "Nowhere"
 msgstr "Nikde"
 
-#: ../ui.py:1431
+#: ../ui.py:1457
 msgid "Original order"
 msgstr "Původní pořadí"
 
-#: ../ui.py:1690
+#: ../ui.py:1724
 msgid "Really close without saving settings?"
 msgstr "Opravdu zavřít bez uloženého nastavení?"
 
-#: ../ui.py:1577
+#: ../ui.py:1611
 msgid "Receiver MAC"
 msgstr "MAC přijímače"
 
@@ -430,7 +430,7 @@ msgid "Remove the 'autoinstall' file from a local backup."
 msgstr "Odstraní soubor 'autoinstall' z lokální zálohy."
 
 #
-#: ../ui.py:313 ../ui.py:487 ../ui.py:1368
+#: ../ui.py:313 ../ui.py:487 ../ui.py:1394
 msgid "Restore"
 msgstr "Obnovit"
 
@@ -446,7 +446,7 @@ msgstr "Obnova nastavení ze zvoleného archivu. Zkontroluje se MAC adresa, arch
 msgid "Restore settings from the latest valid backup archive (same as pressing the blue button on the main screen)."
 msgstr "Obnovuje nastavení z posledního platného archivu (stejné jako stisknutí modrého tlačítka na hlavní obrazovce)"
 
-#: ../ui.py:1456
+#: ../ui.py:1484
 msgid "Restore this backup archive and restart?"
 msgstr "Obnovit zálohu z tohoto archivu a restartovat?"
 
@@ -465,11 +465,11 @@ msgstr ""
 "\n"
 "%s"
 
-#: ../ui.py:1458
+#: ../ui.py:1492
 msgid "Restore this backup archive anyway and restart?"
 msgstr "Obnovit přesto zálohu z tohoto archivu a restartovat?"
 
-#: ../ui.py:1369 ../ui.py:1431
+#: ../ui.py:1395 ../ui.py:1457
 msgid "Reverse order"
 msgstr "Otočit pořadí"
 
@@ -486,7 +486,7 @@ msgstr "Spustit autoinstall"
 msgid "Running..."
 msgstr "Probíhá..."
 
-#: ../ui.py:34
+#: ../ui.py:35
 msgid "SD"
 msgstr "SD"
 
@@ -495,7 +495,7 @@ msgid "Same as local"
 msgstr "Stejné jako lokální"
 
 #
-#: ../ui.py:311 ../ui.py:1638
+#: ../ui.py:311 ../ui.py:1672
 msgid "Save"
 msgstr "Uložit"
 
@@ -517,7 +517,7 @@ msgid "Search time: %s"
 msgstr "Čas hledání: %s"
 
 #
-#: ../ui.py:1678
+#: ../ui.py:1712
 msgid "Select"
 msgstr "Zvolit"
 
@@ -530,7 +530,7 @@ msgid "Select files to backup"
 msgstr "Výběr souborů pro zálohování"
 
 #
-#: ../ui.py:1669
+#: ../ui.py:1703
 msgid "Select files/folders to backup"
 msgstr "Vyberte soubory/složky pro zálohování"
 
@@ -548,7 +548,7 @@ msgstr "Zvolte, jak často se mají vytvářet automatické zálohy."
 msgid "Set the reference time for automatic backups."
 msgstr "Čas spuštění automatických záloh."
 
-#: ../ui.py:1581
+#: ../ui.py:1615
 msgid "Slot"
 msgstr "Slot"
 
@@ -570,7 +570,18 @@ msgstr ""
 "\n"
 "Chcete přesto pokračovat?"
 
-#: ../ui.py:32
+#: ../ui.py:1491
+#, python-format
+msgid ""
+"The following local files for this receiver will be deleted before restoring the selected archive:\n"
+"%s\n"
+"\n"
+msgstr ""
+"Před obnovením vybraného archivu budou odstraněny následující soubory lokální zálohy tohoto přijímače:\n"
+"%s\n"
+"\n"
+
+#: ../ui.py:33
 msgid "USB"
 msgstr "USB"
 
@@ -578,7 +589,7 @@ msgstr "USB"
 msgid "Unable to read backup archive status"
 msgstr "Nepodařilo se přečíst stav archivu zálohy"
 
-#: ../ui.py:1549
+#: ../ui.py:1582
 msgid "Unable to read backup archive."
 msgstr "Nepodařilo se přečíst archiv."
 
@@ -586,11 +597,11 @@ msgstr "Nepodařilo se přečíst archiv."
 msgid "Unable to read local backup status"
 msgstr "Nepodařilo se přečíst stav lokální zálohy"
 
-#: ../ui.py:208 ../ui.py:222
+#: ../ui.py:209 ../ui.py:223
 msgid "Unknown time"
 msgstr "Neznámý čas"
 
-#: ../ui.py:1187
+#: ../ui.py:1213
 msgid "autobackup.info file is missing in archive"
 msgstr "archiv neobsahuje soubor autobackup.info"
 
@@ -598,6 +609,6 @@ msgstr "archiv neobsahuje soubor autobackup.info"
 msgid "from: "
 msgstr "z: "
 
-#: ../ui.py:71
+#: ../ui.py:72
 msgid "root"
 msgstr "root"
